@@ -1,0 +1,45 @@
+<!-- signup.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Input Type</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+     <h1>📱 Calculator</h1>
+    <div class="box">
+      <input type="text" id="display" placeholder="0" readonly>
+      <div class="calc-buttons">
+        <button onclick="display.value += '1'">1</button>
+        <button onclick="display.value += '2'">2</button>
+        <button onclick="display.value += '3'">3</button>
+        <button onclick="display.value += '4'">4</button><br>
+
+        <button onclick="display.value += '5'">5</button>
+        <button onclick="display.value += '6'">6</button>
+        <button onclick="display.value += '7'">7</button>
+        <button onclick="display.value += '8'">8</button><br>
+        
+        <button onclick="display.value += '9'">9</button>
+        <button onclick="display.value += '+'">+</button>
+        <button onclick="display.value += '-'">-</button>
+        <button onclick="display.value += '*'">*</button><br>
+         <button onclick="display.value += '0'">0</button>
+        <button onclick="display.value = '/'">/</button>
+        <button onclick="display.value += '%'">%</button>
+        <button onclick="display.value = eval(display.value)">=</button>
+        <button onclick="display.value=''">C</button>
+        
+      </div>
+    </div>
+  </div>
+<script src="javascript.js"></script>
+  <script>
+    const display = document.getElementById("display");
+  </script>
+
+</body>
+</html>

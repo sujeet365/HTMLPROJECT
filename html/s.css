@@ -1,0 +1,15 @@
+.flex-container {
+    background-color: blue;
+    display: flex;
+    margin-left: 20px;
+    padding: 25px;
+
+}
+.body{
+    background-color: blue;
+}
+.flex-item {
+    margin: 10px;
+    padding: 20px;
+    border: solid 1px black;
+}

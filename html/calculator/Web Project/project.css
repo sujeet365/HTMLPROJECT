@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #367295;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  margin: 20px;
+}
+
+h1, h2 {
+  color: #a83737;
+}
+
+.box {
+  background: #c18484;
+  padding: 20px;
+  margin: 20px auto;
+  width: 850px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(67, 64, 175, 0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+#display {
+  padding: 10px;
+  border: 1px solid #df1212;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background: #95a1ae;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+

@@ -1,0 +1,36 @@
+ body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #box {
+      width: 300px;
+      height: 30px;
+      background-color: #3498db;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: rgb(137, 67, 67);
+      
+      
+    }
+
+    #imageContainer {
+      position: relative;
+      margin-top: 20px;
+    }
+
+#closeBtn {
+      width: 300px;
+      height: 30px;
+      background-color: #de4728;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: rgb(35, 26, 26);
+      
+      
+}

@@ -1,0 +1,68 @@
+/* style.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e25858;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 30vh;
+}
+
+.container {
+  text-align: center;
+  margin: 25px;
+  background-color: #444444;
+}
+
+h1, h2 {
+  color: #ca5959;
+  background-color: #007bff;
+}
+
+.box {
+  background: rgb(217, 124, 124);
+  padding: 5px;
+  margin: 10px auto;
+  width: 820px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(24, 15, 15, 0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+#display {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #c7cbcf;
+}
+
+.calc-buttons button {
+  width: 50px;
+  margin: 35px;
+  background: #504444;
+  color: rgb(83, 209, 29);
+}

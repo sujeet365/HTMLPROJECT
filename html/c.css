@@ -1,0 +1,55 @@
+
+
+body {
+    background-color: rgb(226, 226, 35);
+ 
+   
+}
+
+.container {
+    background-color: rgb(51, 45, 45);
+    margin: 60px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.image-section img {
+    clip-path: ellipse(30% 60%);
+    width: 200px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.text-section {
+    max-width: 500px;
+    margin-left: 20px;
+}
+
+.text-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.text-section h2 span {
+    color: rgb(255, 204, 0);
+    font-size: 40px;
+    font-style:italic;
+}
+
+.text-section p {
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+button {
+    padding: 10px 20px;
+    background: rgb(51, 45, 45);
+    border: 2px solid white;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}

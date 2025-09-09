@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 10px;
+  background-color: #e7cdcd;
+}
+
+.product-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: left;
+}
+
+.product-card {
+  background: rgb(156, 88, 88);
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(39, 12, 12, 0.1);
+  width: 230px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card img {
+  transform: scale(50%);
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 10px;
+}
+
+.brand {
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #331045;
+}
+
+.description {
+  font-size: 14px;
+  color: #856767;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #c28686;
+  margin-left: 3px;
+  font-size: 2px;
+}
+
+.discount {
+  color: green;
+  font-weight: bold;
+  font-size: 10px;
+}
+
+.sizes,
+.offer {
+  font-size: 12px;
+  color: #812c2c;
+  margin-top: 5px;
+}
+
+.hot-deal {
+  background-color: #e0ffe0;
+  color: green;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 4px 8px;
+  display: inline-block;
+  border-radius: 4px;
+  margin-top: 6px;
+}

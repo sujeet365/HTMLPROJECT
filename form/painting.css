@@ -1,0 +1,25 @@
+#a, #b, #c, #d, #e, #f, #g {
+  border: 4px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #333;
+}
+
+#a, #b, #e, #f {
+  background-color: white;
+}
+
+#c {
+  background-color: red;
+}
+
+#d {
+  background-color: #0033a0; /* deep blue */
+  color: white;
+}
+
+#g {
+  background-color: gold;
+}

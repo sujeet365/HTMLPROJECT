@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gritty Rotation Station</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .navbar {
+      display: flex;
+      gap: 20px;
+      padding: 15px 30px;
+      background-color: rgb(110, 40, 40);
+      border-bottom: 1px solid #ccc;
+    }
+    .navbar a {
+      text-decoration: none;
+      color: black;
+    }
+    .navbar a.active {
+      color: rgb(41, 41, 188);
+    }
+    .hero {
+      background-color: #4c0ae4;
+      color: rgb(146, 67, 67);
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .gritty-img {
+      width: 150px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+    .rotate {
+      animation: rotateXY 2s linear infinite;
+    }
+    @keyframes rotateXY {
+      0% { transform: rotateX(0deg) rotateY(0deg); }
+      25% { transform: rotateX(180deg) rotateY(0deg); }
+      50% { transform: rotateX(180deg) rotateY(180deg); }
+      75% { transform: rotateX(0deg) rotateY(180deg); }
+      100% { transform: rotateX(0deg) rotateY(0deg); }
+    }
+    .description-bar {
+      background-color: #4f2ca0;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      border-top: 1px solid rgb(155, 25, 25);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#" class="active">Gritt-ify</a>
+    <a href="#">Gritty Rotation Station</a>
+    <a href="#">Hide and Go Gritty</a>
+    <a href="#">Gritter</a>
+  </nav>
+
+  <!-- Main Content -->
+  <header class="hero">
+    <h1>Gritty Rotation Station</h1>
+    <img id="gritty" src="download.jpeg" alt="Gritty" class="gritty-img">
+  </header>
+
+  <!-- Description Bar -->
+  <div class="description-bar">
+    To all those that believe everything's better with Gritty's face on it, this one's for you.
+  </div>
+
+  <script>
+    const grittyImg = document.getElementById('gritty');
+    grittyImg.addEventListener('click', () => {
+      grittyImg.classList.toggle('rotate');
+    });
+  </script>
+
+</body>
+</html>

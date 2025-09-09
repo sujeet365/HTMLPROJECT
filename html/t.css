@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.bg-img {
+    position: absolute;
+    clip-path: circle(30%);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.container {
+    background: rgba(128, 128, 128, 0.8); 
+    padding: 5px;
+    border-radius: 5px;
+    width: 100%;
+    margin: 0 ;    
+    overflow: hidden;  
+}
+
+.head {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px 30px;
+    overflow: hidden;
+}
+
+.logo {
+    float: left;
+    color: white;
+    font-size: 24px;
+    margin-right: 50px;
+}
+.logo span {
+    color: orange;
+}
+
+.head ul {
+    list-style: none;
+    float: left;
+    margin: 0;
+    padding: 0;
+}
+.head ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+.head ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.search {
+    float: right;
+}
+.search input {
+    padding: 5px;
+}
+.search button {
+    padding: 5px 10px;
+    background: orange;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.content {
+    margin-top: 80px;
+    font-size: 20px;
+    padding: 30px;
+    color: white;
+}
+
+.left {
+    width: 50%;
+    float: left;
+}
+.left h1 {
+    font-size: 40px;
+}
+.left h1 span {
+    color: orange;
+}
+.left p {
+    margin: 20px 0;
+    max-width: 400px;
+}
+.Explore{
+    transform: scale(1);
+    padding: 10px 20px;
+    background: orange;
+ 
+    color: white;
+    cursor: pointer;
+}
+
+.Connect-Me {
+    clip-path: circle(50%);
+    width: 300px;
+    float: right;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.Connect-Me h2 {
+    color: orange;
+    margin-bottom: 15px;
+}
+.Connect-Me input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+}
+.login-btn {
+    transform: rotate(30deg);
+    width: 20%;
+    padding: 8px;
+    background: orange;
+    color: white;
+    cursor: pointer;
+}
+.login-box a {
+    
+    color: orange;
+    text-decoration: none;
+
+}
+.social img {
+    clip-path: circle(50%);
+    width: 25px;
+    margin: 0 5px;
+    cursor: pointer;
+}

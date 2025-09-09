@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="gritter.css">
+</head>
+<body>
+    <div class="box">
+        <div class="circle">
+            <img src="download.jpeg" alt="" class="main-img">
+        </div>
+        <div class="row">
+            <button onclick="rotate_left()">Rotate Left</button>
+            <button onclick="rotate_right()">Rotate Right</button>
+        </div>  
+    </div>
+
+
+    <script>
+        var d = 90;
+        function rotate_right(){
+            d += 30;
+            document.getElementsByTagName("img")[0].style.transform = "rotate(" + d + "deg)";
+        }
+        function rotate_left(){
+            d -= 30;
+            document.getElementsByTagName("img")[0].style.transform = "rotate(" + d + "deg)";
+        }
+    </script>
+</body>
+</html>
